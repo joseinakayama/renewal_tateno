@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="株式会社舘野製作所は、創業60年の実績を持つ金属機械部品の製造・加工のプロフェッショナルです。明るくきれいな工場で、確かな品質をお届けします。">
+    <title>株式会社 舘野製作所 | 金属機械部品の製造・加工</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#1e5a9f',
+                            600: '#1a4d87',
+                            700: '#164070',
+                            800: '#123359',
+                            900: '#0e2642',
+                        },
+                        accent: {
+                            400: '#ff8c42',
+                            500: '#ff6b35',
+                            600: '#e85d2e',
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out',
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'slide-in-right': 'slideInRight 0.8s ease-out',
+                        'bounce-slow': 'bounce 3s infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideInRight: {
+                            '0%': { opacity: '0', transform: 'translateX(-30px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #1e5a9f 0%, #2c7ac7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e5a9f 0%, #2c7ac7 50%, #1e5a9f 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-900 bg-white">
+    
+    <!-- ヘッダー（固定） -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-effect border-b border-gray-200">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- ロゴ -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-xl sm:text-2xl font-bold">
+                        <span class="gradient-text">株式会社 舘野製作所</span>
+                    </h1>
+                </div>
+                
+                <!-- デスクトップメニュー -->
+                <div class="hidden lg:flex lg:items-center lg:space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-primary-500 font-medium transition-colors relative group">
+                        HOME
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary-500 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#service" class="nav-link text-gray-700 hover:text-primary-500 font-medium transition-colors relative group">
+                        強み / 技術
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary-500 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#facilities" class="nav-link text-gray-700 hover:text-primary-500 font-medium transition-colors relative group">
+                        設備 / 品質
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary-500 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#company" class="nav-link text-gray-700 hover:text-primary-500 font-medium transition-colors relative group">
+                        企業情報
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary-500 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#contact" class="px-6 py-2.5 bg-gradient-to-r from-accent-500 to-accent-400 text-white font-semibold rounded-full hover:shadow-lg hover:scale-105 transition-all duration-300">
+                        お問い合わせ
+                    </a>
+                </div>
+                
+                <!-- ハンバーガーメニューボタン -->
+                <button id="hamburger" class="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
+                    <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path class="hamburger-line-1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16"/>
+                        <path class="hamburger-line-2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16"/>
+                        <path class="hamburger-line-3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- モバイルメニュー -->
+        <div id="mobile-menu" class="lg:hidden hidden">
+            <div class="px-4 pt-2 pb-6 space-y-2 bg-white border-t border-gray-200">
+                <a href="#home" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary-500 rounded-lg transition-colors font-medium">HOME</a>
+                <a href="#service" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary-500 rounded-lg transition-colors font-medium">強み / 技術</a>
+                <a href="#facilities" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary-500 rounded-lg transition-colors font-medium">設備 / 品質</a>
+                <a href="#company" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary-500 rounded-lg transition-colors font-medium">企業情報</a>
+                <a href="#contact" class="block px-4 py-3 bg-gradient-to-r from-accent-500 to-accent-400 text-white text-center rounded-lg font-semibold hover:shadow-lg transition-all">お問い合わせ</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- メインコンテンツ -->
+    <main class="pt-20">
+        
+        <!-- SECTION 1: ヒーローセクション -->
+        <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+            <!-- 背景画像 -->
+            <div class="absolute inset-0">
+                <img src="https://page.gensparksite.com/v1/base64_upload/266361a5d5d1aab357a9c9eff0cc84b8" alt="舘野製作所 工場内観" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-900/90 via-primary-800/85 to-primary-900/90"></div>
+            </div>
+            
+            <!-- 背景装飾 -->
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="absolute -top-40 -right-40 w-80 h-80 bg-white opacity-5 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl"></div>
+            </div>
+            
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center text-white max-w-5xl mx-auto">
+                    <!-- バッジ -->
+                    <div class="inline-flex items-center px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white text-sm font-medium mb-8 animate-fade-in">
+                        <span class="w-2 h-2 bg-accent-400 rounded-full mr-2 animate-pulse"></span>
+                        創業60年の信頼と実績
+                    </div>
+                    
+                    <h2 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-8 leading-tight animate-fade-in-up">
+                        明るくきれいな工場で、<br>
+                        <span class="text-accent-400">確かな品質</span>を。
+                    </h2>
+                    
+                    <p class="text-xl sm:text-2xl md:text-3xl font-light mb-12 leading-relaxed animate-fade-in-up opacity-90">
+                        創業60年の実績で、お客様のニーズに応える<br class="hidden sm:block">
+                        金属機械部品製造のプロフェッショナルです。
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up">
+                        <a href="#contact" class="inline-flex items-center px-8 py-4 bg-accent-500 text-white text-lg font-bold rounded-full hover:bg-accent-600 hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+                            加工のご相談・お見積もりはこちら
+                            <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#service" class="inline-flex items-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white text-lg font-bold rounded-full border-2 border-white hover:bg-white hover:text-primary-500 transition-all duration-300">
+                            詳しく見る
+                        </a>
+                    </div>
+                    
+                    <!-- スクロールインジケーター -->
+                    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce-slow">
+                        <i class="fas fa-chevron-down text-white text-2xl opacity-70"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 2: 強み / 技術 -->
+        <section id="service" class="py-20 md:py-32 bg-gradient-to-b from-gray-50 to-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- セクションヘッダー -->
+                <div class="text-center mb-16 md:mb-20">
+                    <div class="inline-block px-4 py-2 bg-primary-50 text-primary-500 rounded-full text-sm font-bold tracking-wider mb-4">
+                        SERVICE & STRENGTH
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6 gradient-text">
+                        強み / 技術
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        多種多様なニーズに応える、信頼の加工技術
+                    </p>
+                </div>
+                
+                <!-- カードグリッド -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- カード1: 対応可能な加工 -->
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl p-8 card-hover border border-gray-100">
+                        <div class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-cogs text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">対応可能な加工</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                                <span class="text-gray-700">NC旋盤加工 / 旋盤加工</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                                <span class="text-gray-700">マシニング加工</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                                <span class="text-gray-700">フライス加工 / ミリング加工</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                                <span class="text-gray-700">溶接加工</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- カード2: 得意分野 -->
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl p-8 card-hover border border-gray-100">
+                        <div class="w-16 h-16 bg-gradient-to-br from-accent-500 to-accent-400 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-star text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">得意分野</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            特に、<span class="font-bold text-primary-600">回転体加工</span>や<span class="font-bold text-primary-600">建設機械用部品の製造</span>を得意としています。
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            長年の経験と高度な技術力で、高精度な製品を安定的にご提供いたします。
+                        </p>
+                    </div>
+                    
+                    <!-- カード3: 主要製品例 -->
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl p-8 card-hover border border-gray-100 md:col-span-2 lg:col-span-1">
+                        <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-industry text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">主要製品例</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            バルブ部品、消防部品など、様々な産業分野の金属機械部品を製造しています。
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            お客様のご要望に応じた柔軟な対応が可能です。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 3: 設備 / 品質 -->
+        <section id="facilities" class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- セクションヘッダー -->
+                <div class="text-center mb-16 md:mb-20">
+                    <div class="inline-block px-4 py-2 bg-primary-50 text-primary-500 rounded-full text-sm font-bold tracking-wider mb-4">
+                        FACILITIES & QUALITY
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6 gradient-text">
+                        設備 / 品質
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        確かな品質は、充実の設備から。
+                    </p>
+                </div>
+                
+                <!-- 品質理念 -->
+                <div class="bg-gradient-to-r from-primary-500 to-primary-600 rounded-2xl p-8 md:p-12 text-white text-center mb-16 shadow-xl">
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                        <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center">
+                            <i class="fas fa-shield-alt text-4xl"></i>
+                        </div>
+                        <p class="text-2xl md:text-3xl font-bold leading-relaxed">
+                            「明るくきれいな工場」を維持し、<br class="hidden md:block">
+                            全工程で高い品質を保証します。
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- 設備グリッド -->
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">11<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">CNC旋盤</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">2<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">マシニングセンター</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">12<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">直立ボール盤</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">6<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">自動タッピング盤</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">6<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">多軸ボール盤</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">1<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">複合フライス盤</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">1<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">旋盤</h3>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 text-center hover:shadow-lg transition-all hover:scale-105 border border-gray-200">
+                        <div class="text-5xl font-black text-primary-500 mb-2">1<span class="text-2xl font-medium">台</span></div>
+                        <h3 class="font-bold text-gray-800">アルゴン溶接機</h3>
+                    </div>
+                </div>
+                
+                <!-- 工場規模 -->
+                <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                    <div class="bg-gradient-to-br from-primary-50 to-blue-50 rounded-2xl p-8 text-center border-2 border-primary-200">
+                        <i class="fas fa-map-marked-alt text-5xl text-primary-500 mb-4"></i>
+                        <h4 class="text-lg font-semibold text-gray-700 mb-2">土地面積</h4>
+                        <p class="text-4xl font-black text-primary-600">600<span class="text-2xl">坪</span></p>
+                    </div>
+                    <div class="bg-gradient-to-br from-primary-50 to-blue-50 rounded-2xl p-8 text-center border-2 border-primary-200">
+                        <i class="fas fa-building text-5xl text-primary-500 mb-4"></i>
+                        <h4 class="text-lg font-semibold text-gray-700 mb-2">建物面積</h4>
+                        <p class="text-4xl font-black text-primary-600">160<span class="text-2xl">坪</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 4: 企業情報 -->
+        <section id="company" class="py-20 md:py-32 bg-gradient-to-b from-gray-50 to-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- セクションヘッダー -->
+                <div class="text-center mb-16 md:mb-20">
+                    <div class="inline-block px-4 py-2 bg-primary-50 text-primary-500 rounded-full text-sm font-bold tracking-wider mb-4">
+                        COMPANY & CLIENTS
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6 gradient-text">
+                        企業情報
+                    </h2>
+                </div>
+                
+                <!-- お知らせ -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 mb-12 border border-gray-100">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <i class="fas fa-bullhorn text-accent-500 mr-3"></i>
+                        お知らせ
+                    </h3>
+                    <div class="flex flex-col md:flex-row md:items-center gap-4 bg-gradient-to-r from-primary-50 to-blue-50 rounded-xl p-6">
+                        <span class="inline-block px-4 py-2 bg-primary-500 text-white rounded-lg text-sm font-bold whitespace-nowrap">2025.10.17 Friday</span>
+                        <span class="text-gray-700 text-lg">ホームページを公開しました。</span>
+                    </div>
+                </div>
+                
+                <!-- 会社概要 -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12 mb-12 border border-gray-100">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-8 pb-4 border-b-4 border-primary-500">会社概要</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <tbody class="divide-y divide-gray-200">
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">会社名</th>
+                                    <td class="py-6 px-6 text-gray-700">株式会社 舘野製作所</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">所在地</th>
+                                    <td class="py-6 px-6 text-gray-700">〒306-0128 茨城県古河市上片田1293-3</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">代表者</th>
+                                    <td class="py-6 px-6 text-gray-700">舘野 洋二</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">創業</th>
+                                    <td class="py-6 px-6 text-gray-700">昭和39年10月1日</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">法人設立</th>
+                                    <td class="py-6 px-6 text-gray-700">昭和47年</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">資本金</th>
+                                    <td class="py-6 px-6 text-gray-700">800万円</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <th class="py-6 px-6 text-left font-bold text-primary-600 bg-gray-50 whitespace-nowrap">従業員数</th>
+                                    <td class="py-6 px-6 text-gray-700">11名</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- 信頼の実績 -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12 border border-gray-100">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-8 pb-4 border-b-4 border-primary-500">信頼の実績</h3>
+                    <div class="grid md:grid-cols-2 gap-12">
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+                                <i class="fas fa-handshake text-primary-500 mr-3 text-2xl"></i>
+                                主な取引先
+                            </h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start text-gray-700 hover:text-primary-600 transition-colors">
+                                    <i class="fas fa-building text-primary-400 mt-1 mr-3"></i>
+                                    <span>エマソン バルブアンドコントロールジャパン株式会社</span>
+                                </li>
+                                <li class="flex items-start text-gray-700 hover:text-primary-600 transition-colors">
+                                    <i class="fas fa-building text-primary-400 mt-1 mr-3"></i>
+                                    <span>株式会社大進製作所</span>
+                                </li>
+                                <li class="flex items-start text-gray-700 hover:text-primary-600 transition-colors">
+                                    <i class="fas fa-building text-primary-400 mt-1 mr-3"></i>
+                                    <span>株式会社富田製作所</span>
+                                </li>
+                                <li class="flex items-start text-gray-700 hover:text-primary-600 transition-colors">
+                                    <i class="fas fa-building text-primary-400 mt-1 mr-3"></i>
+                                    <span>東京サイレン株式会社</span>
+                                </li>
+                                <li class="flex items-start text-gray-700 hover:text-primary-600 transition-colors">
+                                    <i class="fas fa-building text-primary-400 mt-1 mr-3"></i>
+                                    <span>日本ダイヤバルブ株式会社</span>
+                                </li>
+                                <li class="flex items-start text-gray-700 hover:text-primary-600 transition-colors">
+                                    <i class="fas fa-building text-primary-400 mt-1 mr-3"></i>
+                                    <span>岩手製鉄株式会社</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+                                <i class="fas fa-users text-primary-500 mr-3 text-2xl"></i>
+                                加入団体
+                            </h4>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-start text-gray-700">
+                                    <i class="fas fa-check-circle text-primary-400 mt-1 mr-3"></i>
+                                    <span>古河市商工会議所</span>
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <i class="fas fa-check-circle text-primary-400 mt-1 mr-3"></i>
+                                    <span>古河市商工会</span>
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <i class="fas fa-check-circle text-primary-400 mt-1 mr-3"></i>
+                                    <span>古河市倫理法人会</span>
+                                </li>
+                            </ul>
+                            
+                            <h4 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+                                <i class="fas fa-university text-primary-500 mr-3 text-2xl"></i>
+                                取引銀行
+                            </h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start text-gray-700">
+                                    <i class="fas fa-check-circle text-primary-400 mt-1 mr-3"></i>
+                                    <span>常陽銀行牛ヶ谷支店</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 5: お問い合わせ / アクセス -->
+        <section id="contact" class="py-20 md:py-32 bg-gradient-to-br from-primary-500 via-primary-600 to-primary-700 relative overflow-hidden">
+            <!-- 背景装飾 -->
+            <div class="absolute inset-0 opacity-10">
+                <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+            </div>
+            
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <!-- セクションヘッダー -->
+                <div class="text-center mb-16 md:mb-20 text-white">
+                    <div class="inline-block px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-sm font-bold tracking-wider mb-4">
+                        CONTACT & ACCESS
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">
+                        お問い合わせ
+                    </h2>
+                </div>
+                
+                <div class="grid lg:grid-cols-2 gap-12 items-start">
+                    <!-- お問い合わせフォーム -->
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 md:p-10 border border-white/20">
+                        <h3 class="text-2xl md:text-3xl font-bold text-white mb-6 leading-relaxed">
+                            お問い合わせフォーム
+                        </h3>
+                        <p class="text-white/90 mb-8">
+                            まず一度ご相談ください。迅速に対応いたします。
+                        </p>
+                        
+                        <!-- フォーム -->
+                        <form id="contact-form" class="space-y-6">
+                            <!-- 会社名 -->
+                            <div>
+                                <label for="company" class="block text-white font-medium mb-2">
+                                    会社名 <span class="text-accent-400">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="company" 
+                                    name="company" 
+                                    required
+                                    class="w-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-400/50 transition-all"
+                                    placeholder="株式会社〇〇"
+                                >
+                            </div>
+                            
+                            <!-- お名前 -->
+                            <div>
+                                <label for="name" class="block text-white font-medium mb-2">
+                                    お名前 <span class="text-accent-400">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required
+                                    class="w-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-400/50 transition-all"
+                                    placeholder="山田 太郎"
+                                >
+                            </div>
+                            
+                            <!-- メールアドレス -->
+                            <div>
+                                <label for="email" class="block text-white font-medium mb-2">
+                                    メールアドレス <span class="text-accent-400">*</span>
+                                </label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required
+                                    class="w-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-400/50 transition-all"
+                                    placeholder="example@company.co.jp"
+                                >
+                            </div>
+                            
+                            <!-- 電話番号 -->
+                            <div>
+                                <label for="phone" class="block text-white font-medium mb-2">
+                                    電話番号
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone"
+                                    class="w-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-400/50 transition-all"
+                                    placeholder="03-1234-5678"
+                                >
+                            </div>
+                            
+                            <!-- お問い合わせ内容 -->
+                            <div>
+                                <label for="message" class="block text-white font-medium mb-2">
+                                    お問い合わせ内容 <span class="text-accent-400">*</span>
+                                </label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="5"
+                                    required
+                                    class="w-full px-4 py-3 bg-white/10 border border-white/30 rounded-lg text-white placeholder-white/50 focus:outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-400/50 transition-all resize-none"
+                                    placeholder="お問い合わせ内容をご記入ください"
+                                ></textarea>
+                            </div>
+                            
+                            <!-- 送信ボタン -->
+                            <button 
+                                type="submit" 
+                                class="w-full py-4 bg-accent-500 hover:bg-accent-600 text-white text-lg font-bold rounded-xl hover:shadow-2xl transition-all hover:scale-105 flex items-center justify-center gap-2"
+                            >
+                                <i class="fas fa-paper-plane"></i>
+                                送信する
+                            </button>
+                            
+                            <!-- 送信結果メッセージ -->
+                            <div id="form-message" class="hidden p-4 rounded-lg text-center font-medium"></div>
+                        </form>
+                        
+                        <!-- 直接連絡先 -->
+                        <div class="mt-8 pt-8 border-t border-white/20">
+                            <p class="text-white/80 text-sm mb-4">または直接ご連絡ください</p>
+                            <div class="flex flex-wrap gap-4 text-sm">
+                                <a href="tel:0280763761" class="flex items-center gap-2 text-white hover:text-accent-400 transition-colors">
+                                    <i class="fas fa-phone"></i>
+                                    0280-76-3761
+                                </a>
+                                <a href="mailto:tateno-ss@h4.dion.ne.jp" class="flex items-center gap-2 text-white hover:text-accent-400 transition-colors">
+                                    <i class="fas fa-envelope"></i>
+                                    tateno-ss@h4.dion.ne.jp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- アクセスマップ -->
+                    <div class="bg-white rounded-2xl p-6 md:p-8 shadow-2xl">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                            <i class="fas fa-map-marker-alt text-primary-500 mr-3"></i>
+                            アクセスマップ
+                        </h3>
+                        <div class="rounded-xl overflow-hidden shadow-lg">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3218.937719878744!2d139.78959387549085!3d36.21670870037403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601f4dc8ed8e9b3d%3A0xc89a3446a0f50c29!2z5qCq5byP5Lya56S-6IiY6YeO6KO95L2c5omA!5e0!3m2!1sja!2sjp!4v1760686887264!5m2!1sja!2sjp" 
+                                width="100%" 
+                                height="400" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                class="w-full h-96">
+                            </iframe>
+                        </div>
+                        <div class="mt-6 p-4 bg-gray-50 rounded-lg">
+                            <p class="text-gray-700">
+                                <i class="fas fa-map-pin text-primary-500 mr-2"></i>
+                                <span class="font-medium">〒306-0128 茨城県古河市上片田1293-3</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- フッター -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+                <!-- 企業情報 -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 gradient-text">株式会社 舘野製作所</h3>
+                    <div class="space-y-2 text-gray-400">
+                        <p class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>〒306-0128<br>茨城県古河市上片田1293-3</span>
+                        </p>
+                        <p>
+                            <i class="fas fa-phone mr-3"></i>
+                            <a href="tel:0280763761" class="hover:text-white transition-colors">0280-76-3761</a>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- ナビゲーション -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">サイトマップ</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">HOME</a></li>
+                        <li><a href="#service" class="hover:text-white transition-colors">強み / 技術</a></li>
+                        <li><a href="#facilities" class="hover:text-white transition-colors">設備 / 品質</a></li>
+                        <li><a href="#company" class="hover:text-white transition-colors">企業情報</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                
+                <!-- お問い合わせ -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">お問い合わせ</h4>
+                    <p class="text-gray-400 mb-4">お気軽にご相談ください</p>
+                    <a href="#contact" class="inline-block px-6 py-3 bg-accent-500 hover:bg-accent-600 text-white font-semibold rounded-lg transition-all hover:scale-105">
+                        お問い合わせフォーム
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; Tateno Seisakusho Co., Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
